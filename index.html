@@ -1801,5 +1801,14 @@ else title();
 let last=performance.now();
 if(!STUDIO)R.setAnimationLoop(()=>{const now=performance.now(),dt=Math.max(0,Math.min(.05,(now-last)/1000));last=now;update(dt);monUpdate(dt);R.render(SC,cam);renderMon()});
 </script>
+<!-- 네이버 애널리틱스: 방문 수 집계 -->
+<script type="text/javascript" src="https://wcs.pstatic.net/wcslog.js"></script>
+<script type="text/javascript">
+if(!wcs_add) var wcs_add = {};
+wcs_add["wa"] = "55f7ed472ba7b";
+if(window.wcs) {
+  wcs_do();
+}
+</script>
 </body>
 </html>
