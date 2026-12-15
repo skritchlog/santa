@@ -15,6 +15,8 @@ canvas{display:block}
 #kid i{width:8px;height:8px;border-radius:50%;background:#9be3bd;box-shadow:0 0 8px #9be3bd;transition:.3s}
 #meter{flex:1;height:10px;border-radius:99px;background:rgba(255,255,255,.18);overflow:hidden;border:1px solid rgba(255,255,255,.25)}
 #meter b{display:block;height:100%;width:0;background:#9be3bd;border-radius:99px}
+#meter{min-width:70px}
+@media (max-width:620px){#hud{gap:6px;padding:0 10px}#hud .pill{font-size:12px;padding:7px 10px;flex:0 1 auto;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}#kid{gap:6px}#items{margin-left:auto}#meter{position:absolute;left:10px;right:10px;top:calc(100% + 7px);height:8px;min-width:0}}
 #items{display:flex;gap:10px;white-space:nowrap}
 #tm{display:flex;align-items:center;gap:8px;white-space:nowrap;font-variant-numeric:tabular-nums;transition:background .3s,border-color .3s}
 #tm i{width:11px;height:11px;border-radius:50%;box-shadow:inset -3px -2px 0 0 #ffe7a8;transform:rotate(-20deg)}
